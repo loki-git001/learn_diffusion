@@ -1,0 +1,28 @@
+[project]
+name = "learn-diffusion"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "diffusers>=0.43.0",
+    "ftfy>=6.3.1",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "pyarrow>=27.0.0",
+    "python-dotenv>=1.2.4",
+    "torch>=2.14.1",
+    "torchvision>=0.29.2",
+    "transformers>=5.27.1",
+]
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+torchaudio = { index = "pytorch" }
